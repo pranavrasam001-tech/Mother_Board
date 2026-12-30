@@ -10,12 +10,6 @@ So this is where the motherboard starts. I picked the NXP i.MX 8M Mini as the ma
 
 ## Images:
 
-![Journal image](images/image_001.png)
-
-![Journal image](images/image_002.png)
-
-![Journal image](images/image_003.png)
-
 ------
 
 # date: 25/12
@@ -29,12 +23,6 @@ So this is where the motherboard starts. I picked the NXP i.MX 8M Mini as the ma
 Every power pin on the processor needs small capacitors close to it, to keep the voltage steady when the chip suddenly pulls more current. So this part is mostly the same thing again and again: go through each voltage, see how many capacitors it needs and what value, and add them. Not exciting, but the board won't work properly without it.
 
 ## Images:
-
-![Journal image](images/image_005.png)
-
-![Journal image](images/image_006.png)
-
-![Journal image](images/image_007.png)
 
 ------
 
@@ -50,14 +38,6 @@ The processor needs a clock to run, like a heartbeat. There is a 24 MHz crystal 
 
 ## Images:
 
-![Journal image](images/image_008.png)
-
-![Journal image](images/image_009.png)
-
-![Journal image](images/image_010.png)
-
-![Journal image](images/image_011.png)
-
 ------
 
 # date: 25/12
@@ -71,16 +51,6 @@ The processor needs a clock to run, like a heartbeat. There is a 24 MHz crystal 
 This is the RAM. I went with LPDDR4, which is fast but not easy to work with. It has a lot of data lines going to the processor, and each one has to go to the right pin. After that came its power pins, its own set of capacitors, and a few resistors that need exact values. The empty pins are marked as not connected, so KiCad doesn't complain about them.
 
 ## Images:
-
-![Journal image](images/image_012.png)
-
-![Journal image](images/image_013.png)
-
-![Journal image](images/image_014.png)
-
-![Journal image](images/image_015.png)
-
-![Journal image](images/image_016.png)
 
 ------
 
@@ -96,12 +66,6 @@ The processor needs many voltages, and they have to turn on in the right order. 
 
 ## Images:
 
-![Journal image](images/image_017.png)
-
-![Journal image](images/image_018.png)
-
-![Journal image](images/image_019.png)
-
 ------
 
 # date: 26/12
@@ -115,14 +79,6 @@ The processor needs many voltages, and they have to turn on in the right order. 
 The board runs from a normal 12 V adapter. After the power jack there is a fuse, then a part that protects the board if the power is connected the wrong way round, and one more that takes care of voltage spikes. Then a converter brings 12 V down to 5 V for everything else. There is also a tiny regulator here that makes 1.2 V.
 
 ## Images:
-
-![Journal image](images/image_020.png)
-
-![Journal image](images/image_021.png)
-
-![Journal image](images/image_022.png)
-
-![Journal image](images/image_023.png)
 
 ------
 
@@ -138,14 +94,6 @@ This is the 16 GB storage chip, where the operating system will sit. I decided t
 
 ## Images:
 
-![Journal image](images/image_024.png)
-
-![Journal image](images/image_025.png)
-
-![Journal image](images/image_026.png)
-
-![Journal image](images/image_027.png)
-
 ------
 
 # date: 26/12
@@ -159,16 +107,6 @@ This is the 16 GB storage chip, where the operating system will sit. I decided t
 I wanted two USB ports on the board. Each one has a small switch chip that cuts the power if something plugged in takes too much current. Each one also has a protection chip, so a static shock from your hand doesn't kill the processor. The rest is a few resistors, capacitors and test points around them.
 
 ## Images:
-
-![Journal image](images/image_028.png)
-
-![Journal image](images/image_029.png)
-
-![Journal image](images/image_030.png)
-
-![Journal image](images/image_031.png)
-
-![Journal image](images/image_032.png)
 
 ------
 
@@ -184,18 +122,6 @@ The processor doesn't have HDMI by itself, so a converter chip (ADV7535) goes in
 
 ## Images:
 
-![Journal image](images/image_033.png)
-
-![Journal image](images/image_034.png)
-
-![Journal image](images/image_035.png)
-
-![Journal image](images/image_036.png)
-
-![Journal image](images/image_037.png)
-
-![Journal image](images/image_038.png)
-
 ------
 
 # date: 26/12
@@ -209,18 +135,6 @@ The processor doesn't have HDMI by itself, so a converter chip (ADV7535) goes in
 This one is for the network port. I used the AR8031, because NXP uses it too, so there is something to compare with. It needs its own 25 MHz crystal and a lot of small parts around it. The chip and the processor don't use the same voltage on some lines, so two small converter chips sit in between. The port also has its LEDs.
 
 ## Images:
-
-![Journal image](images/image_039.png)
-
-![Journal image](images/image_040.png)
-
-![Journal image](images/image_041.png)
-
-![Journal image](images/image_042.png)
-
-![Journal image](images/image_043.png)
-
-![Journal image](images/image_044.png)
 
 ------
 
@@ -236,14 +150,6 @@ For sound I used the SGTL5000 chip. The board has three jacks: headphone, line o
 
 ## Images:
 
-![Journal image](images/image_045.png)
-
-![Journal image](images/image_046.png)
-
-![Journal image](images/image_047.png)
-
-![Journal image](images/image_048.png)
-
 ------
 
 # date: 27/12
@@ -257,12 +163,6 @@ For sound I used the SGTL5000 chip. The board has three jacks: headphone, line o
 I added one camera and one display connector, in the Raspberry Pi style, because those cables and modules are easy to get. The processor has only one display output, and HDMI already uses it. So I added a switch chip which sends the signal either to HDMI or to the display. These photos show 4 data lanes for the display. Later, during routing, I changed the display to 2 lanes.
 
 ## Images:
-
-![Journal image](images/image_049.png)
-
-![Journal image](images/image_050.png)
-
-![Journal image](images/image_051.png)
 
 ------
 
@@ -278,22 +178,6 @@ This part is for connecting other things later. There is a pin header with free 
 
 ## Images:
 
-![Journal image](images/image_052.png)
-
-![Journal image](images/image_053.png)
-
-![Journal image](images/image_054.png)
-
-![Journal image](images/image_055.png)
-
-![Journal image](images/image_056.png)
-
-![Journal image](images/image_057.png)
-
-![Journal image](images/image_058.png)
-
-![Journal image](images/image_059.png)
-
 ------
 
 # date: 27/12
@@ -307,20 +191,6 @@ This part is for connecting other things later. There is a pin header with free 
 This is the biggest symbol of all, with all the signal pins of the processor: memory, USB, network, display, audio, everything. Each pin got a name so it connects to the right block. I also added the debug connector, two power LEDs, an on/off button and test points. With this, the schematic side was complete.
 
 ## Images:
-
-![Journal image](images/image_060.png)
-
-![Journal image](images/image_061.png)
-
-![Journal image](images/image_062.png)
-
-![Journal image](images/image_063.png)
-
-![Journal image](images/image_064.png)
-
-![Journal image](images/image_065.png)
-
-![Journal image](images/image_066.png)
 
 ------
 
@@ -336,18 +206,6 @@ Now the PCB. I started with the connectors, because their place is more or less 
 
 ## Images:
 
-![Journal image](images/image_067.png)
-
-![Journal image](images/image_068.png)
-
-![Journal image](images/image_069.png)
-
-![Journal image](images/image_070.png)
-
-![Journal image](images/image_071.png)
-
-![Journal image](images/image_072.png)
-
 ------
 
 # date: 28/12
@@ -361,8 +219,6 @@ Now the PCB. I started with the connectors, because their place is more or less 
 This is the 12 V to 5 V part. It looks small, but placing matters a lot here. The big coil and the capacitors have to be close to the chip, or it can make noise and disturb the rest of the board. The names are overlapping in the photo, so that still needs cleaning.
 
 ## Images:
-
-![Journal image](images/image_073.png)
 
 ------
 
@@ -378,8 +234,6 @@ This is the most crowded place on the board. The processor is in the middle, the
 
 ## Images:
 
-![Journal image](images/image_074.png)
-
 ------
 
 # date: 29/12
@@ -393,8 +247,6 @@ This is the most crowded place on the board. The processor is in the middle, the
 The first tracks are the power input: from the jack to the fuse, then the protection part, and then on to the rest. These are wider than the others because all the current of the board goes through here.
 
 ## Images:
-
-![Journal image](images/image_075.png)
 
 ------
 
@@ -410,8 +262,6 @@ This is near the HDMI chip. The pins are very small and very close to each other
 
 ## Images:
 
-![Journal image](images/image_076.png)
-
 ------
 
 # date: 29/12
@@ -425,8 +275,6 @@ This is near the HDMI chip. The pins are very small and very close to each other
 This is the full board while the routing was still going on. It has 8 layers and more than 500 components, so routing it was a major challenge. I had to work through a large number of connections while keeping tracks clear of one another and choosing suitable paths across the different layers. The processor, memory and other high-speed interfaces made the routing especially difficult because their signal paths need careful planning. I checked the routing in KiCad as I worked through the board.
 
 ## Images:
-
-![Journal image](images/image_077.png)
 
 ------
 
@@ -442,8 +290,6 @@ I ran the error check in KiCad and it showed more than 1000 errors, with 33 conn
 
 ## Images:
 
-![Journal image](images/image_078.png)
-
 ------
 
 # date: 30/12
@@ -457,7 +303,3 @@ I ran the error check in KiCad and it showed more than 1000 errors, with 33 conn
 After several rounds of checking and correcting the PCB, the errors came down to around 450, with only 1 open connection remaining. Most of the remaining issues involved pairs of signal tracks that needed to be the same length. Finding and correcting these problems was difficult because the connections had to be checked carefully without creating new clearance or routing issues. I continued reviewing the board in KiCad until the check showed 0 errors. Around 400 warnings are still present, mostly related to printed text on the board. The board is not ready to order yet because the memory signal lengths still need to be matched.
 
 ## Images:
-
-![Journal image](images/image_079.png)
-
-![Journal image](images/image_080.png)
