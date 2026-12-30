@@ -9,6 +9,9 @@
 So this is where the motherboard starts. I picked the NXP i.MX 8M Mini as the main chip. KiCad didn't have a ready-made symbol for it, so I had to create the symbol from the datasheet. This was difficult because the processor has a large number of pins, and each pin name and number had to be checked carefully. I started with the power and ground pins, grouping the different voltage pins correctly and making sure the ground connections were identified. Even a small pin-mapping mistake here could affect the whole board.
 
 ## Images:
+<img width="862" height="752" alt="image" src="https://github.com/user-attachments/assets/5d02e41c-1d96-453a-92bd-ee9c4f6fd8f5" />
+<img width="563" height="422" alt="image" src="https://github.com/user-attachments/assets/873d9f40-0ec8-4572-9269-a3a1a18fa127" />
+<img width="493" height="752" alt="image" src="https://github.com/user-attachments/assets/a772380a-0e55-4231-b387-4459e07cc7d9" />
 
 ------
 
@@ -23,6 +26,9 @@ So this is where the motherboard starts. I picked the NXP i.MX 8M Mini as the ma
 Every power pin on the processor needs small capacitors close to it, to keep the voltage steady when the chip suddenly pulls more current. So this part is mostly the same thing again and again: go through each voltage, see how many capacitors it needs and what value, and add them. Not exciting, but the board won't work properly without it.
 
 ## Images:
+<img width="530" height="500" alt="image" src="https://github.com/user-attachments/assets/70ac125c-eed5-4c48-bf25-6422f1286e13" />
+<img width="451" height="517" alt="image" src="https://github.com/user-attachments/assets/0cd37ba6-bf0e-4bb1-a4eb-50ca9c6bda84" />
+<img width="370" height="505" alt="image" src="https://github.com/user-attachments/assets/4fda514b-2bb4-4c8a-a1db-8b589ebc900f" />
 
 ------
 
@@ -37,6 +43,10 @@ Every power pin on the processor needs small capacitors close to it, to keep the
 The processor needs a clock to run, like a heartbeat. There is a 24 MHz crystal for the main chip and a slow 32.768 kHz one for keeping time. I also added the reset button and the pull-up resistors, so the chip doesn't restart by itself. Some test points went in too, so I can check these signals with a meter later.
 
 ## Images:
+<img width="457" height="360" alt="image" src="https://github.com/user-attachments/assets/8f50767f-b875-4e29-85ac-217b1dcce0de" />
+<img width="626" height="482" alt="image" src="https://github.com/user-attachments/assets/31f0434d-86c8-47fc-ae87-4a1e0a20557a" />
+<img width="1338" height="365" alt="image" src="https://github.com/user-attachments/assets/9a61641e-501b-4675-86bd-02bd2698ae11" />
+<img width="1116" height="412" alt="image" src="https://github.com/user-attachments/assets/c6574f0a-0812-4ec3-b970-f5f2ae79caa6" />
 
 ------
 
@@ -51,6 +61,11 @@ The processor needs a clock to run, like a heartbeat. There is a 24 MHz crystal 
 This is the RAM. I went with LPDDR4, which is fast but not easy to work with. It has a lot of data lines going to the processor, and each one has to go to the right pin. After that came its power pins, its own set of capacitors, and a few resistors that need exact values. The empty pins are marked as not connected, so KiCad doesn't complain about them.
 
 ## Images:
+<img width="947" height="427" alt="image" src="https://github.com/user-attachments/assets/79a42aba-1261-42cd-8a8f-a2b57fe38d3f" />
+<img width="912" height="490" alt="image" src="https://github.com/user-attachments/assets/5cbe2582-0c3a-471d-a320-e4c69a8b5717" />
+<img width="565" height="276" alt="image" src="https://github.com/user-attachments/assets/db35c90e-a33a-48d9-86ae-140075dddc58" />
+<img width="452" height="762" alt="image" src="https://github.com/user-attachments/assets/c605a11e-e3d1-430a-bde8-b18e91f00df9" />
+<img width="555" height="638" alt="image" src="https://github.com/user-attachments/assets/f59de1ca-f3e9-4bea-aa3d-d88668def687" />
 
 ------
 
@@ -65,6 +80,9 @@ This is the RAM. I went with LPDDR4, which is fast but not easy to work with. It
 The processor needs many voltages, and they have to turn on in the right order. Doing that with separate parts would be messy, so I used one chip made for this, the PCA9450. It takes 5 V and makes most of the voltages for the board. The coils and capacitors are on its right side, and the control lines from the processor are on the left.
 
 ## Images:
+<img width="513" height="777" alt="image" src="https://github.com/user-attachments/assets/19097b10-79ee-4e1e-9329-ab8273f304f5" />
+<img width="590" height="427" alt="image" src="https://github.com/user-attachments/assets/62c47e72-30d6-4f8e-b8fc-56ddbeeaeeea" />
+<img width="752" height="712" alt="image" src="https://github.com/user-attachments/assets/2786de9c-6e1a-4f6e-aae7-f2559425bd53" />
 
 ------
 
@@ -79,6 +97,10 @@ The processor needs many voltages, and they have to turn on in the right order. 
 The board runs from a normal 12 V adapter. After the power jack there is a fuse, then a part that protects the board if the power is connected the wrong way round, and one more that takes care of voltage spikes. Then a converter brings 12 V down to 5 V for everything else. There is also a tiny regulator here that makes 1.2 V.
 
 ## Images:
+<img width="592" height="578" alt="image" src="https://github.com/user-attachments/assets/61a66906-7b79-44af-8088-177c03740779" />
+<img width="1198" height="570" alt="image" src="https://github.com/user-attachments/assets/e826620b-3d19-4814-83c1-e9356b64c48c" />
+<img width="876" height="722" alt="image" src="https://github.com/user-attachments/assets/8e427d7a-beca-449f-999c-c34804ac9d01" />
+<img width="1075" height="442" alt="image" src="https://github.com/user-attachments/assets/24cec55a-7eb7-4ee6-b833-0b564e97b3cf" />
 
 ------
 
@@ -93,6 +115,12 @@ The board runs from a normal 12 V adapter. After the power jack there is a fuse,
 This is the 16 GB storage chip, where the operating system will sit. I decided the board should start only from this chip, no SD card, just to keep it simple. The resistors in the last photo tell the processor where to look when it turns on. The two big blocks full of crosses are only pins that aren't used.
 
 ## Images:
+<img width="617" height="567" alt="image" src="https://github.com/user-attachments/assets/f65f44cc-eb31-4eee-a38b-ac75339a8a04" />
+<img width="677" height="667" alt="image" src="https://github.com/user-attachments/assets/2fefac28-dc5a-4b09-b394-8f64c8e98431" />
+
+
+
+
 
 ------
 
