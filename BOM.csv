@@ -100,8 +100,3 @@ No.,Quantity,Comment,Designator,Footprint,Value,Manufacturer Part,Manufacturer,S
 99,1,SMT assembly,SMT-ASSEMBLY,,,,,,JLCPCB,,,,
 ,,Component subtotal per board (rows 1-94),,,,,,,,243.1834,243.1834,,
 ,,,,,,,,,,,,,
-,0,240 1% - DO NOT FIT,R14,R_0402_1005Metric,240 1%,,,,,,,,
-,0,10k - DO NOT FIT,"R26,R27,R35",R_0402_1005Metric,10k,,,,,,,,
-,0,4.7k - DO NOT FIT,R48,R_0402_1005Metric,4.7k,,,,,,,,
-,0,2k - DO NOT FIT,R49,R_0402_1005Metric,2k,,,,,,,,
-,0,0 - DO NOT FIT,R79,R_0402_1005Metric,0,,,,,,,,
