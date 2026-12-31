@@ -1,0 +1,55 @@
+(version 1)
+
+# JLCPCB 8-layer JLC08161H-3313. Widths from the JLCPCB impedance calculator; 100 ohm inner gap from a field solver.
+
+# 0.09 mm neck-down is allowed only inside the BGA courtyards.
+
+(rule "DDR 50 ohm outer"
+  (condition "A.hasNetclass('DDR_50R') && (A.Layer == 'F.Cu' || A.Layer == 'B.Cu') && !A.intersectsCourtyard('U1') && !A.intersectsCourtyard('U2') && !A.intersectsCourtyard('U6') && !A.intersectsCourtyard('U11') && !A.intersectsCourtyard('U23')")
+  (constraint track_width (min 0.1460mm) (opt 0.1510mm) (max 0.1610mm)))
+
+(rule "DDR 50 ohm inner"
+  (condition "A.hasNetclass('DDR_50R') && (A.Layer == 'In2.Cu' || A.Layer == 'In5.Cu') && !A.intersectsCourtyard('U1') && !A.intersectsCourtyard('U2') && !A.intersectsCourtyard('U6') && !A.intersectsCourtyard('U11') && !A.intersectsCourtyard('U23')")
+  (constraint track_width (min 0.1157mm) (opt 0.1207mm) (max 0.1307mm)))
+
+(rule "Single-ended 50 ohm outer"
+  (condition "A.hasNetclass('SINGLE_50R') && (A.Layer == 'F.Cu' || A.Layer == 'B.Cu') && !A.intersectsCourtyard('U1') && !A.intersectsCourtyard('U2') && !A.intersectsCourtyard('U6') && !A.intersectsCourtyard('U11') && !A.intersectsCourtyard('U23')")
+  (constraint track_width (min 0.1460mm) (opt 0.1510mm) (max 0.1610mm)))
+
+(rule "Single-ended 50 ohm inner"
+  (condition "A.hasNetclass('SINGLE_50R') && (A.Layer == 'In2.Cu' || A.Layer == 'In5.Cu') && !A.intersectsCourtyard('U1') && !A.intersectsCourtyard('U2') && !A.intersectsCourtyard('U6') && !A.intersectsCourtyard('U11') && !A.intersectsCourtyard('U23')")
+  (constraint track_width (min 0.1157mm) (opt 0.1207mm) (max 0.1307mm)))
+
+(rule "DDR pair 85 ohm outer"
+  (condition "A.hasNetclass('DDR_85R_PAIR') && (A.Layer == 'F.Cu' || A.Layer == 'B.Cu') && !A.intersectsCourtyard('U1') && !A.intersectsCourtyard('U2') && !A.intersectsCourtyard('U6') && !A.intersectsCourtyard('U11') && !A.intersectsCourtyard('U23')")
+  (constraint track_width (min 0.1380mm) (opt 0.1430mm) (max 0.1530mm))
+  (constraint diff_pair_gap (min 0.117mm) (opt 0.127mm) (max 0.177mm)))
+
+(rule "DDR pair 85 ohm inner"
+  (condition "A.hasNetclass('DDR_85R_PAIR') && (A.Layer == 'In2.Cu' || A.Layer == 'In5.Cu') && !A.intersectsCourtyard('U1') && !A.intersectsCourtyard('U2') && !A.intersectsCourtyard('U6') && !A.intersectsCourtyard('U11') && !A.intersectsCourtyard('U23')")
+  (constraint track_width (min 0.1192mm) (opt 0.1242mm) (max 0.1342mm))
+  (constraint diff_pair_gap (min 0.117mm) (opt 0.127mm) (max 0.177mm)))
+
+(rule "USB 90 ohm outer"
+  (condition "A.hasNetclass('USB_90R') && (A.Layer == 'F.Cu' || A.Layer == 'B.Cu') && !A.intersectsCourtyard('U1') && !A.intersectsCourtyard('U2') && !A.intersectsCourtyard('U6') && !A.intersectsCourtyard('U11') && !A.intersectsCourtyard('U23')")
+  (constraint track_width (min 0.1184mm) (opt 0.1234mm) (max 0.1334mm))
+  (constraint diff_pair_gap (min 0.117mm) (opt 0.127mm) (max 0.177mm)))
+
+(rule "USB 90 ohm inner"
+  (condition "A.hasNetclass('USB_90R') && (A.Layer == 'In2.Cu' || A.Layer == 'In5.Cu') && !A.intersectsCourtyard('U1') && !A.intersectsCourtyard('U2') && !A.intersectsCourtyard('U6') && !A.intersectsCourtyard('U11') && !A.intersectsCourtyard('U23')")
+  (constraint track_width (min 0.1050mm) (opt 0.1100mm) (max 0.1200mm))
+  (constraint diff_pair_gap (min 0.117mm) (opt 0.127mm) (max 0.177mm)))
+
+(rule "Pair 100 ohm outer"
+  (condition "A.hasNetclass('DIFF_100R') && (A.Layer == 'F.Cu' || A.Layer == 'B.Cu') && !A.intersectsCourtyard('U1') && !A.intersectsCourtyard('U2') && !A.intersectsCourtyard('U6') && !A.intersectsCourtyard('U11') && !A.intersectsCourtyard('U23')")
+  (constraint track_width (min 0.0900mm) (opt 0.0950mm) (max 0.1050mm))
+  (constraint diff_pair_gap (min 0.117mm) (opt 0.127mm) (max 0.177mm)))
+
+(rule "Pair 100 ohm inner"
+  (condition "A.hasNetclass('DIFF_100R') && (A.Layer == 'In2.Cu' || A.Layer == 'In5.Cu') && !A.intersectsCourtyard('U1') && !A.intersectsCourtyard('U2') && !A.intersectsCourtyard('U6') && !A.intersectsCourtyard('U11') && !A.intersectsCourtyard('U23')")
+  (constraint track_width (min 0.0900mm) (opt 0.0900mm) (max 0.1000mm))
+  (constraint diff_pair_gap (min 0.136mm) (opt 0.146mm) (max 0.196mm)))
+
+(rule "Pair skew 1 ps"
+  (condition "A.hasNetclass('DDR_85R_PAIR') || A.hasNetclass('USB_90R') || A.hasNetclass('DIFF_100R')")
+  (constraint skew (max 0.15mm) (within_diff_pairs)))

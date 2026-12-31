@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "MotherBoard") (type "KiCad") (uri "${KIPRJMOD}/MotherBoard.pretty") (options "") (descr "Exact footprints for this board, drawn from datasheets"))
+)
