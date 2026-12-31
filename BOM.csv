@@ -1,0 +1,107 @@
+No.,Quantity,Comment,Designator,Footprint,Value,Manufacturer Part,Manufacturer,Supplier Part,Supplier,Unit Price (USD),Total Cost (USD),Price Link,Price Basis
+1,8,10uF,"C1,C2,C9,C10,C17,C23,C29,C39",C_0402_1005Metric,10uF,ZRB15XR60J106ME12D,Murata Electronics,C703695,JLCPCB/LCSC,0.1083,0.8664,https://jlcpcb.com/partdetail/C703695,"JLCPCB list price, small quantity, 2026-12-31"
+2,24,1uF,"C3,C4,C5,C6,C7,C8,C11,C12,C13,C14,C15,C16,C18,C19,C20,C21,C22,C24,C25,C26,C27,C28,C48,C50",C_0201_0603Metric,1uF,CL03A105MQ3CSNC,Samsung Electro-Mechanics,C170152,JLCPCB/LCSC,0.0037,0.0888,https://jlcpcb.com/partdetail/C170152,"JLCPCB list price, small quantity, 2026-12-31; Samsung used; the 0201 part listed in the schematic has only 45 in stock"
+3,20,0.22uF,"C30,C31,C32,C33,C35,C36,C37,C38,C40,C41,C42,C43,C44,C46,C47,C49,C51,C52,C53,C54",C_0201_0603Metric,0.22uF,CL03A224KQ3NNNC,Samsung Electro-Mechanics,C318546,JLCPCB/LCSC,0.0093,0.186,https://jlcpcb.com/partdetail/C318546,"JLCPCB list price, small quantity, 2026-12-31; Samsung 6.3V used; the 10V part named in the schematic was not found"
+4,2,4.7uF,"C34,C45",C_0402_1005Metric,4.7uF,CL05A475KP5NRNC,Samsung Electro-Mechanics,C368809,JLCPCB/LCSC,0.0125,0.025,https://jlcpcb.com/partdetail/C368809,"JLCPCB list price, small quantity, 2026-12-31"
+5,1,2.2nF,C55,C_0201_0603Metric,2.2nF,GRM033R71C222KA88D,Murata Electronics,C97860,JLCPCB/LCSC,0.0274,0.0274,https://jlcpcb.com/partdetail/C97860,"JLCPCB list price, small quantity, 2026-12-31"
+6,2,12pF,"C56,C57",C_0402_1005Metric,12pF,0402CG120J500NT,FH (Guangdong Fenghua Advanced Tech),C1547,JLCPCB/LCSC,0.0019,0.0038,https://jlcpcb.com/partdetail/C1547,"JLCPCB list price, small quantity, 2026-12-31"
+7,2,22pF,"C58,C59",C_0402_1005Metric,22pF,0402CG220J500NT,FH (Guangdong Fenghua Advanced Tech),C1555,JLCPCB/LCSC,0.0016,0.0032,https://jlcpcb.com/partdetail/C1555,"JLCPCB list price, small quantity, 2026-12-31"
+8,26,10uF,"C60,C61,C62,C63,C68,C69,C70,C71,C77,C78,C79,C80,C94,C95,C96,C98,C119,C132,C134,C136,C138,C140,C142,C145,C152,C160",C_0603_1608Metric,10uF,CL10A106KP8NNNC,Samsung Electro-Mechanics,C19702,JLCPCB/LCSC,0.0131,0.3406,https://jlcpcb.com/partdetail/C19702,"JLCPCB list price, small quantity, 2026-12-31"
+9,32,0.22uF,"C64,C65,C66,C67,C72,C73,C74,C75,C76,C81,C82,C83,C84,C85,C117,C118,C120,C121,C122,C124,C127,C130,C151,C153,C154,C156,C157,C161,C162,C163,C164,C165",C_0402_1005Metric,0.22uF,CL05B224KO5NNNC,Samsung Electro-Mechanics,C16772,JLCPCB/LCSC,0.0081,0.2592,https://jlcpcb.com/partdetail/C16772,"JLCPCB list price, small quantity, 2026-12-31"
+10,9,22uF,"C86,C87,C88,C89,C90,C91,C178,C180,C202",C_0805_2012Metric,22uF,CL21A226MAQNNNE,Samsung Electro-Mechanics,C45783,JLCPCB/LCSC,0.0456,0.4104,https://jlcpcb.com/partdetail/C45783,"JLCPCB list price, small quantity, 2026-12-31"
+11,15,1uF,"C92,C100,C101,C102,C104,C105,C114,C115,C123,C150,C158,C166,C167,C168,C173",C_0402_1005Metric,1uF,CL05A105KA5NQNC,Samsung Electro-Mechanics,C52923,JLCPCB/LCSC,0.0039,0.0585,https://jlcpcb.com/partdetail/C52923,"JLCPCB list price, small quantity, 2026-12-31"
+12,6,4.7uF,"C93,C97,C99,C116,C126,C170",C_0603_1608Metric,4.7uF,CL10A475KO8NNNC,Samsung Electro-Mechanics,C19666,JLCPCB/LCSC,0.0114,0.0684,https://jlcpcb.com/partdetail/C19666,"JLCPCB list price, small quantity, 2026-12-31"
+13,2,2.2uF,"C103,C184",C_0402_1005Metric,2.2uF,CL05A225MQ5NSNC,Samsung Electro-Mechanics,C12530,JLCPCB/LCSC,0.0044,0.0088,https://jlcpcb.com/partdetail/C12530,"JLCPCB list price, small quantity, 2026-12-31"
+14,2,10uF,"C106,C107",C_1206_3216Metric,10uF,CL31A106KBHNNNE,Samsung Electro-Mechanics,C13585,JLCPCB/LCSC,0.0715,0.143,https://jlcpcb.com/partdetail/C13585,"JLCPCB list price, small quantity, 2026-12-31"
+15,44,0.1uF,"C108,C110,C125,C128,C133,C135,C137,C139,C141,C143,C144,C146,C155,C159,C169,C171,C172,C174,C175,C176,C177,C179,C181,C182,C183,C185,C186,C187,C189,C190,C191,C192,C193,C194,C195,C196,C197,C198,C199,C200,C201,C203,C204,C205",C_0402_1005Metric,0.1uF,CL05B104KB54PNC,Samsung Electro-Mechanics,C307331,JLCPCB/LCSC,0.0086,0.3784,https://jlcpcb.com/partdetail/C307331,"JLCPCB list price, small quantity, 2026-12-31"
+16,1,47nF,C109,C_0402_1005Metric,47nF,CC0402KRX7R9BB473,YAGEO,C272875,JLCPCB/LCSC,0.0029,0.0029,https://jlcpcb.com/partdetail/C272875,"JLCPCB list price, small quantity, 2026-12-31"
+17,1,150pF,C111,C_0402_1005Metric,150pF,0402CG151J500NT,FH (Guangdong Fenghua Advanced Tech),C12220,JLCPCB/LCSC,0.0066,0.0066,https://jlcpcb.com/partdetail/C12220,"JLCPCB list price, small quantity, 2026-12-31"
+18,3,22uF,"C112,C113,C188",C_1206_3216Metric,22uF,CL31A226KAHNNNE,Samsung Electro-Mechanics,C12891,JLCPCB/LCSC,0.0615,0.1845,https://jlcpcb.com/partdetail/C12891,"JLCPCB list price, small quantity, 2026-12-31"
+19,1,120uF,C129,CP_Elec_6.3x5.8,120uF,APXE100ARA121MF61G,NCC(Nippon Chemi-Con),C3274310,JLCPCB/LCSC,0.2648,0.2648,https://jlcpcb.com/partdetail/C3274310,"JLCPCB list price, small quantity, 2026-12-31; JLCPCB shows it out of stock"
+20,2,1000pF 2kV,"C131,C149",C_1206_3216Metric,1000pF 2kV,1206B102K202NT,FH (Guangdong Fenghua Advanced Tech),C9196,JLCPCB/LCSC,0.0155,0.031,https://jlcpcb.com/partdetail/C9196,"JLCPCB list price, small quantity, 2026-12-31"
+21,2,27pF,"C147,C148",C_0402_1005Metric,27pF,0402CG270J500NT,FH (Guangdong Fenghua Advanced Tech),C1557,JLCPCB/LCSC,0.0017,0.0034,https://jlcpcb.com/partdetail/C1557,"JLCPCB list price, small quantity, 2026-12-31"
+22,1,SMBJ15A,D1,D_SMB,,SMBJ15A,Littelfuse,C83846,JLCPCB/LCSC,0.1062,0.1062,https://jlcpcb.com/partdetail/C83846,"JLCPCB list price, small quantity, 2026-12-31"
+23,6,ESD5B5.0ST1G,"D2,D3,D4,D5,D6,D7",D_SOD-523,,ESD5B5.0ST1G,onsemi,C93623,JLCPCB/LCSC,0.029,0.174,https://jlcpcb.com/partdetail/C93623,"JLCPCB list price, small quantity, 2026-12-31"
+24,1,NSR0320MW2T1G,D8,D_SOD-323,,NSR0320MW2T1G,onsemi,C48192,JLCPCB/LCSC,0.0618,0.0618,https://jlcpcb.com/partdetail/C48192,"JLCPCB list price, small quantity, 2026-12-31"
+25,1,KT-0603G,D9,LED_0603_1608Metric,,KT-0603G,Hubei KENTO Elec,C12624,JLCPCB/LCSC,0.0119,0.0119,https://jlcpcb.com/partdetail/C12624,"JLCPCB list price, small quantity, 2026-12-31; LED chosen by colour and size; schematic gives no part number"
+26,1,KT-0603R,D10,LED_0603_1608Metric,,KT-0603R,Hubei KENTO Elec,C2286,JLCPCB/LCSC,0.0077,0.0077,https://jlcpcb.com/partdetail/C2286,"JLCPCB list price, small quantity, 2026-12-31; LED chosen by colour and size; schematic gives no part number"
+27,1,5A,F1,Fuse_1206_3216Metric,5A,SF-1206F500-2,BOURNS,C48332,JLCPCB/LCSC,0.3337,0.3337,https://jlcpcb.com/partdetail/C48332,"JLCPCB list price, small quantity, 2026-12-31"
+28,6,60R,"FB1,FB2,FB3,FB4,FB5,FB6",L_0603_1608Metric,60R,BLM18PG600SN1D,Murata Electronics,C85834,JLCPCB/LCSC,0.0204,0.1224,https://jlcpcb.com/partdetail/C85834,"JLCPCB list price, small quantity, 2026-12-31; Bead chosen by value and size"
+29,3,120R,"FB7,FB8,FB9",L_0603_1608Metric,120R,BLM18PG121SN1D,Murata Electronics,C14709,JLCPCB/LCSC,0.014,0.042,https://jlcpcb.com/partdetail/C14709,"JLCPCB list price, small quantity, 2026-12-31; Bead chosen by value and size"
+30,4,CMC_120R,"FL1,FL2,FL3,FL4",L_CommonModeChoke_Coilcraft_0805USB,CMC_120R,,,,,,,,
+31,1,PJ-063AH,J1,BarrelJack_CUI_PJ-063AH_Horizontal,,PJ-063AH,Same Sky/CUl,C22434582,JLCPCB/LCSC,2.1823,2.1823,https://jlcpcb.com/partdetail/C22434582,"JLCPCB list price, small quantity, 2026-12-31"
+32,1,PZ254V-12-4P,J2,PinHeader_2x02_P2.54mm_Vertical,,PZ254V-12-4P,XFCN,C492419,JLCPCB/LCSC,0.0338,0.0338,https://jlcpcb.com/partdetail/C492419,"JLCPCB list price, small quantity, 2026-12-31; Generic header chosen by size; check height"
+33,1,475900001,J3,USB_Micro-AB_Molex_47590-0001,,475900001,MOLEX,C136001,JLCPCB/LCSC,0.7062,0.7062,https://jlcpcb.com/partdetail/C136001,"JLCPCB list price, small quantity, 2026-12-31"
+34,1,UJ2-AH-4-TH,J4,USB_A_SameSky_UJ2-AH-4-TH_Horizontal,,UJ2-AH-4-TH,Same Sky,,DigiKey,1.22,1.22,https://www.digikey.com/en/products/detail/cui-devices/UJ2-AH-4-TH/6187909,
+35,1,10029449-001RLF,J5,HDMI_A_Amphenol_10029449-x01xLF_Horizontal,,10029449-001RLF,Amphenol ICC,C428493,JLCPCB/LCSC,1.6613,1.6613,https://jlcpcb.com/partdetail/C428493,"JLCPCB list price, small quantity, 2026-12-31"
+36,1,HR851178C,J6,RJ45_HanRun_HR851178A_Horizontal,,HR851178C,HanRun,,,2.8212,2.8212,https://jlcpcb.com/partdetail/C2931908,
+37,3,SJ-3523-SMT-TR,"J7,J8,J9",Jack_3.5mm_CUI_SJ-3523-SMT_Horizontal_PinNumbers,,SJ-3523-SMT-TR,Same Sky/CUl,C4991872,JLCPCB/LCSC,1.2173,3.6519,https://jlcpcb.com/partdetail/C4991872,"JLCPCB list price, small quantity, 2026-12-31"
+38,2,FH12-22S-0.5SH(55),"J10,J11",Hirose_FH12-22S-0.5SH_1x22-1MP_P0.50mm_Horizontal,,FH12-22S-0.5SH(55),HRS(Hirose),C597981,JLCPCB/LCSC,2.1086,4.2172,https://jlcpcb.com/partdetail/C597981,"JLCPCB list price, small quantity, 2026-12-31"
+39,1,PZ254V-11-02P,J12,PinHeader_1x02_P2.54mm_Vertical,,PZ254V-11-02P,XFCN,C492401,JLCPCB/LCSC,0.0169,0.0169,https://jlcpcb.com/partdetail/C492401,"JLCPCB list price, small quantity, 2026-12-31; Generic header chosen by size; check height"
+40,1,PZ254V-12-16P,J13,PinHeader_2x08_P2.54mm_Vertical,,PZ254V-12-16P,XFCN,C492425,JLCPCB/LCSC,0.0993,0.0993,https://jlcpcb.com/partdetail/C492425,"JLCPCB list price, small quantity, 2026-12-31; Generic header chosen by size; check height"
+41,2,PZ254V-11-06P,"J14,J15",PinHeader_1x06_P2.54mm_Vertical,,PZ254V-11-06P,XFCN,C492405,JLCPCB/LCSC,0.044,0.088,https://jlcpcb.com/partdetail/C492405,"JLCPCB list price, small quantity, 2026-12-31; Generic header chosen by size; check height"
+42,1,SM04B-SRSS-TB(LF)(SN),J16,JST_SH_SM04B-SRSS-TB_1x04-1MP_P1.00mm_Horizontal,,SM04B-SRSS-TB(LF)(SN),JST,C160404,JLCPCB/LCSC,0.2278,0.2278,https://jlcpcb.com/partdetail/C160404,"JLCPCB list price, small quantity, 2026-12-31"
+43,1,PM254V-11-06-H85,J17,PinSocket_1x06_P2.54mm_Vertical,,PM254V-11-06-H85,XFCN,C2832269,JLCPCB/LCSC,0.0757,0.0757,https://jlcpcb.com/partdetail/C2832269,"JLCPCB list price, small quantity, 2026-12-31; Generic header chosen by size; check height"
+44,1,PZ127VS-12-10-H10-A38,J18,PinHeader_2x05_P1.27mm_Vertical_SMD,,PZ127VS-12-10-H10-A38,XFCN,C2935458,JLCPCB/LCSC,0.1565,0.1565,https://jlcpcb.com/partdetail/C2935458,"JLCPCB list price, small quantity, 2026-12-31; Generic header chosen by size; check height"
+45,4,0.47uH,"L1,L2,L3,L4",L_1008_2520Metric,0.47uH,DFE252012F-R47M=P2,Murata Electronics,C703140,JLCPCB/LCSC,0.1495,0.598,https://jlcpcb.com/partdetail/C703140,"JLCPCB list price, small quantity, 2026-12-31; Inductor chosen to meet the current rating in the schematic"
+46,2,0.47uH,"L5,L6",L_Murata_DFE201610P,0.47uH,DFE201610P-R47M=P2,Murata Electronics,C882980,JLCPCB/LCSC,0.1218,0.2436,https://jlcpcb.com/partdetail/C882980,"JLCPCB list price, small quantity, 2026-12-31; Inductor chosen to meet the current rating in the schematic"
+47,1,3.3uH,L7,L_Wuerth_HCI-1050,3.3uH,744325330,Wurth Elektronik,,Quarktwin,3.84,3.84,https://www.quarktwin.com/product-detail/w-rth-elektronik-744325330/13631769,
+48,1,4.7uH,L8,L_1008_2520Metric,4.7uH,DFE252012F-4R7M=P2,Murata Electronics,C668313,JLCPCB/LCSC,0.1413,0.1413,https://jlcpcb.com/partdetail/C668313,"JLCPCB list price, small quantity, 2026-12-31"
+49,1,AO4407A,Q1,SOIC-8_3.9x4.9mm_P1.27mm,,AO4407A,Alpha & Omega Semicon,C16072,JLCPCB/LCSC,0.3404,0.3404,https://jlcpcb.com/partdetail/C16072,"JLCPCB list price, small quantity, 2026-12-31"
+50,17,100k,"R1,R4,R8,R9,R10,R19,R25,R118,R119,R120,R121,R122,R123,R124,R125,R126,R127",R_0402_1005Metric,100k,0402WGF1003TCE,UNI-ROYAL(Uniroyal Elec),C25741,JLCPCB/LCSC,0.001,0.017,https://jlcpcb.com/partdetail/C25741,"JLCPCB list price, small quantity, 2026-12-31"
+51,55,10k,"R2,R3,R11,R24,R28,R29,R30,R31,R32,R33,R34,R37,R41,R60,R64,R65,R66,R67,R69,R70,R71,R72,R73,R74,R75,R76,R83,R84,R85,R86,R87,R88,R89,R90,R93,R94,R95,R96,R97,R98,R99,R100,R101,R102,R103,R104,R105,R106,R107,R108,R109,R110,R111,R112,R113",R_0402_1005Metric,10k,0402WGF1002TCE,UNI-ROYAL(Uniroyal Elec),C25744,JLCPCB/LCSC,0.0009,0.0495,https://jlcpcb.com/partdetail/C25744,"JLCPCB list price, small quantity, 2026-12-31"
+52,1,510k,R5,R_0402_1005Metric,510k,0402WGF5103TCE,UNI-ROYAL(Uniroyal Elec),C11616,JLCPCB/LCSC,0.0019,0.0019,https://jlcpcb.com/partdetail/C11616,"JLCPCB list price, small quantity, 2026-12-31"
+53,6,0,"R6,R7,R58,R59,R80,R81",R_0402_1005Metric,0,0402WGF0000TCE,UNI-ROYAL(Uniroyal Elec),C17168,JLCPCB/LCSC,0.001,0.006,https://jlcpcb.com/partdetail/C17168,"JLCPCB list price, small quantity, 2026-12-31"
+54,2,240 1%,"R12,R13",R_0402_1005Metric,240 1%,0402WGF2400TCE,UNI-ROYAL(Uniroyal Elec),C25094,JLCPCB/LCSC,0.0013,0.0026,https://jlcpcb.com/partdetail/C25094,"JLCPCB list price, small quantity, 2026-12-31"
+55,2,150 1%,"R15,R16",R_0402_1005Metric,150 1%,0402WGF1500TCE,UNI-ROYAL(Uniroyal Elec),C25082,JLCPCB/LCSC,0.0012,0.0024,https://jlcpcb.com/partdetail/C25082,"JLCPCB list price, small quantity, 2026-12-31"
+56,5,4.7k,"R17,R18,R45,R46,R115",R_0402_1005Metric,4.7k,0402WGF4701TCE,UNI-ROYAL(Uniroyal Elec),C25900,JLCPCB/LCSC,0.001,0.005,https://jlcpcb.com/partdetail/C25900,"JLCPCB list price, small quantity, 2026-12-31"
+57,1,169k,R20,R_0402_1005Metric,169k,0402WGF1693TCE,UNI-ROYAL(Uniroyal Elec),C25758,JLCPCB/LCSC,0.001,0.001,https://jlcpcb.com/partdetail/C25758,"JLCPCB list price, small quantity, 2026-12-31"
+58,1,36.1k,R21,R_0402_1005Metric,36.1k,,,,,,,,
+59,1,30.1k,R22,R_0402_1005Metric,30.1k,0402WGF3012TCE,UNI-ROYAL(Uniroyal Elec),C29402,JLCPCB/LCSC,0.0012,0.0012,https://jlcpcb.com/partdetail/C29402,"JLCPCB list price, small quantity, 2026-12-31"
+60,1,73.2k 1%,R23,R_0402_1005Metric,73.2k 1%,0402WGF7322TCE,UNI-ROYAL(Uniroyal Elec),C26986,JLCPCB/LCSC,0.0013,0.0013,https://jlcpcb.com/partdetail/C26986,"JLCPCB list price, small quantity, 2026-12-31"
+61,4,46.4k 1%,"R36,R40,R91,R92",R_0402_1005Metric,46.4k 1%,0402WGF4642TCE,UNI-ROYAL(Uniroyal Elec),C52378,JLCPCB/LCSC,0.001,0.004,https://jlcpcb.com/partdetail/C52378,"JLCPCB list price, small quantity, 2026-12-31"
+62,2,30k 1%,"R38,R42",R_0402_1005Metric,30k 1%,0402WGF3002TCE,UNI-ROYAL(Uniroyal Elec),C25776,JLCPCB/LCSC,0.0012,0.0024,https://jlcpcb.com/partdetail/C25776,"JLCPCB list price, small quantity, 2026-12-31"
+63,2,200 1%,"R39,R43",R_0402_1005Metric,200 1%,0402WGF2000TCE,UNI-ROYAL(Uniroyal Elec),C25087,JLCPCB/LCSC,0.0013,0.0026,https://jlcpcb.com/partdetail/C25087,"JLCPCB list price, small quantity, 2026-12-31"
+64,2,100,"R44,R114",R_0402_1005Metric,100,0402WGF1000TCE,UNI-ROYAL(Uniroyal Elec),C25076,JLCPCB/LCSC,0.0011,0.0022,https://jlcpcb.com/partdetail/C25076,"JLCPCB list price, small quantity, 2026-12-31"
+65,3,2k,"R47,R52,R53",R_0402_1005Metric,2k,0402WGF2001TCE,UNI-ROYAL(Uniroyal Elec),C4109,JLCPCB/LCSC,0.0018,0.0054,https://jlcpcb.com/partdetail/C4109,"JLCPCB list price, small quantity, 2026-12-31"
+66,3,1k,"R50,R116,R117",R_0402_1005Metric,1k,0402WGF1001TCE,UNI-ROYAL(Uniroyal Elec),C11702,JLCPCB/LCSC,0.0009,0.0027,https://jlcpcb.com/partdetail/C11702,"JLCPCB list price, small quantity, 2026-12-31"
+67,1,47k,R51,R_0402_1005Metric,47k,0402WGF4702TCE,UNI-ROYAL(Uniroyal Elec),C25792,JLCPCB/LCSC,0.0017,0.0017,https://jlcpcb.com/partdetail/C25792,"JLCPCB list price, small quantity, 2026-12-31"
+68,1,210k 1%,R54,R_0402_1005Metric,210k 1%,0402WGF2103TCE,UNI-ROYAL(Uniroyal Elec),C58827,JLCPCB/LCSC,0.0012,0.0012,https://jlcpcb.com/partdetail/C58827,"JLCPCB list price, small quantity, 2026-12-31"
+69,2,33,"R55,R56",R_0402_1005Metric,33,0402WGF330JTCE,UNI-ROYAL(Uniroyal Elec),C25105,JLCPCB/LCSC,0.0009,0.0018,https://jlcpcb.com/partdetail/C25105,"JLCPCB list price, small quantity, 2026-12-31"
+70,1,1M,R57,R_0402_1005Metric,1M,0402WGF1004TCE,UNI-ROYAL(Uniroyal Elec),C26083,JLCPCB/LCSC,0.001,0.001,https://jlcpcb.com/partdetail/C26083,"JLCPCB list price, small quantity, 2026-12-31"
+71,3,1.5k 1%,"R61,R62,R63",R_0402_1005Metric,1.5k 1%,0402WGF1501TCE,UNI-ROYAL(Uniroyal Elec),C25867,JLCPCB/LCSC,0.0018,0.0054,https://jlcpcb.com/partdetail/C25867,"JLCPCB list price, small quantity, 2026-12-31"
+72,1,2.37k 1%,R68,R_0402_1005Metric,2.37k 1%,0402WGF2371TCE,UNI-ROYAL(Uniroyal Elec),C25881,JLCPCB/LCSC,0.0024,0.0024,https://jlcpcb.com/partdetail/C25881,"JLCPCB list price, small quantity, 2026-12-31"
+73,2,270,"R77,R78",R_0402_1005Metric,270,0402WGF2700TCE,UNI-ROYAL(Uniroyal Elec),C25099,JLCPCB/LCSC,0.0011,0.0022,https://jlcpcb.com/partdetail/C25099,"JLCPCB list price, small quantity, 2026-12-31"
+74,1,2.2k,R82,R_0402_1005Metric,2.2k,0402WGF2201TCE,UNI-ROYAL(Uniroyal Elec),C25879,JLCPCB/LCSC,0.001,0.001,https://jlcpcb.com/partdetail/C25879,"JLCPCB list price, small quantity, 2026-12-31"
+75,2,PTS645SM43SMTR92LFS,"SW1,SW2",SW_SPST_PTS645Sx43SMTR92,,PTS645SM43SMTR92LFS,C&K,C221880,JLCPCB/LCSC,0.2936,0.5872,https://jlcpcb.com/partdetail/C221880,"JLCPCB list price, small quantity, 2026-12-31"
+76,1,MIMX8MM6DVTLZAA,U1,NXP_FCBGA-486_14x14mm_Layout27x27_P0.5mm,,MIMX8MM6DVTLZAA,NXP Semicon,C880326,JLCPCB/LCSC,21.7404,21.7404,https://jlcpcb.com/partdetail/C880326,"JLCPCB list price, small quantity, 2026-12-31"
+77,1,MT53D512M32D2DS-053 WT:D,U2,BGA-200_10x14.5mm_Layout12x22_P0.8x0.65mm,,MT53D512M32D2DS-053 WT:D,Micron Tech,C476209,JLCPCB/LCSC,109.467,109.467,https://jlcpcb.com/partdetail/C476209,"JLCPCB list price, small quantity, 2026-12-31"
+78,1,PCA9450AAHNY,U3,NXP_SOT949-6_HVQFN-56-1EP_7x7mm_P0.4mm_EP4.7x4.7mm,,PCA9450AAHNY,NXP Semicon,C5191349,JLCPCB/LCSC,4.3023,4.3023,https://jlcpcb.com/partdetail/C5191349,"JLCPCB list price, small quantity, 2026-12-31; low stock (2)"
+79,1,TPS56837RPAR,U4,Texas_RPA0010A_VQFN-HR-10_3x3mm,,TPS56837RPAR,Texas Instruments,C22428366,JLCPCB/LCSC,2.2052,2.2052,https://jlcpcb.com/partdetail/C22428366,"JLCPCB list price, small quantity, 2026-12-31"
+80,1,TLV75512PDBVR,U5,SOT-23-5,,TLV75512PDBVR,Texas Instruments,C2877864,JLCPCB/LCSC,0.2255,0.2255,https://jlcpcb.com/partdetail/C2877864,"JLCPCB list price, small quantity, 2026-12-31"
+81,1,SDINBDG4-16G-I1,U6,LFBGA-153_11.5x13mm_Layout14x14_P0.5mm,,SDINBDG4-16G-I1,SanDisk,,,44.5096,44.5096,https://jlcpcb.com/partdetail/C2830396,
+82,5,TPS2553DBVR,"U7,U9,U15,U32,U44",SOT-23-6,,TPS2553DBVR,Texas Instruments,C55266,JLCPCB/LCSC,0.5325,2.6625,https://jlcpcb.com/partdetail/C55266,"JLCPCB list price, small quantity, 2026-12-31"
+83,1,TPD4S012DRYR,U8,Texas_USON-6_1x1.45mm_P0.5mm_SMD,,TPD4S012DRYR,Texas Instruments,C96506,JLCPCB/LCSC,0.4522,0.4522,https://jlcpcb.com/partdetail/C96506,"JLCPCB list price, small quantity, 2026-12-31"
+84,1,USBLC6-2SC6,U10,SOT-23-6,,USBLC6-2SC6,STMicroelectronics,C7519,JLCPCB/LCSC,0.1665,0.1665,https://jlcpcb.com/partdetail/C7519,"JLCPCB list price, small quantity, 2026-12-31"
+85,1,ADV7535BCBZ-RL7,U11,ADI_WLCSP-49_CB-49-1_3.46x3.46mm_P0.5mm,,ADV7535BCBZ-RL7,Analog Devices,C5252368,JLCPCB/LCSC,10.8473,10.8473,https://jlcpcb.com/partdetail/C5252368,"JLCPCB list price, small quantity, 2026-12-31"
+86,17,TPD4E05U06DQAR,"U12,U13,U14,U19,U20,U24,U25,U26,U27,U28,U29,U38,U39,U40,U41,U42,U43",Texas_DQA0010A_USON-10_1x2.5mm_P0.5mm,,TPD4E05U06DQAR,Texas Instruments,C138714,JLCPCB/LCSC,0.0893,1.5181,https://jlcpcb.com/partdetail/C138714,"JLCPCB list price, small quantity, 2026-12-31"
+87,1,AR8031-AL1B-R,U16,AR8031_QFN-48-1EP_6x6mm_P0.4mm_EP3.8x3.8mm,,AR8031-AL1B-R,Qualcomm,C22432342,JLCPCB/LCSC,3.9123,3.9123,https://jlcpcb.com/partdetail/C22432342,"JLCPCB list price, small quantity, 2026-12-31"
+88,4,TXS0102DCTR,"U17,U22,U30,U33",Texas_DCT0008A_SSOP-8_3x3mm_P0.65mm,,TXS0102DCTR,Texas Instruments,C324082,JLCPCB/LCSC,0.4915,1.966,https://jlcpcb.com/partdetail/C324082,"JLCPCB list price, small quantity, 2026-12-31"
+89,6,SN74AVC1T45DBVR,"U18,U31,U34,U35,U36,U37",SOT-23-6,,SN74AVC1T45DBVR,Texas Instruments,C131978,JLCPCB/LCSC,0.6046,3.6276,https://jlcpcb.com/partdetail/C131978,"JLCPCB list price, small quantity, 2026-12-31"
+90,1,SGTL5000XNBA3,U21,QFN-32-1EP_5x5mm_P0.5mm_EP3.45x3.45mm,,SGTL5000XNBA3,NXP Semicon,C5196742,JLCPCB/LCSC,5.2508,5.2508,https://jlcpcb.com/partdetail/C5196742,"JLCPCB list price, small quantity, 2026-12-31"
+91,1,TS5MP645YFPR,U23,Texas_YFP0036_DSBGA-36_2.42x2.42mm_P0.4mm,,TS5MP645YFPR,Texas Instruments,C2673311,JLCPCB/LCSC,2.4198,2.4198,https://jlcpcb.com/partdetail/C2673311,"JLCPCB list price, small quantity, 2026-12-31"
+92,1,24MHz,Y1,Crystal_SMD_SeikoEpson_TSX3225-4Pin_3.2x2.5mm,24MHz,X1E0000211158,Epson,,,,,,
+93,1,32.768kHz,Y2,Crystal_SMD_3215-2Pin_3.2x1.5mm,32.768kHz,ABS07-32.768KHZ-T,Abracon LLC,C130253,JLCPCB/LCSC,0.657,0.657,https://jlcpcb.com/partdetail/C130253,"JLCPCB list price, small quantity, 2026-12-31"
+94,1,25MHz,Y3,Crystal_SMD_SeikoEpson_TSX3225-4Pin_3.2x2.5mm,25MHz,TSX-3225 25.0000MF10P-C0,Epson,,,,,,
+95,1,"PCB fabrication - 8 layer, 170 x 140 mm",PCB-FABRICATION,,,,,,JLCPCB,,,,
+96,1,PCBA setup fee,PCBA-SETUP-FEE,,,,,,JLCPCB,,,,
+97,1,PCBA stencil fee,PCBA-STENCIL-FEE,,,,,,JLCPCB,,,,
+98,1,Extended components fee,EXTENDED-PART-FEE,,,,,,JLCPCB,,,,
+99,1,SMT assembly,SMT-ASSEMBLY,,,,,,JLCPCB,,,,
+,,Component subtotal per board (rows 1-94),,,,,,,,243.1834,243.1834,,
+,,,,,,,,,,,,,
+,0,240 1% - DO NOT FIT,R14,R_0402_1005Metric,240 1%,,,,,,,,
+,0,10k - DO NOT FIT,"R26,R27,R35",R_0402_1005Metric,10k,,,,,,,,
+,0,4.7k - DO NOT FIT,R48,R_0402_1005Metric,4.7k,,,,,,,,
+,0,2k - DO NOT FIT,R49,R_0402_1005Metric,2k,,,,,,,,
+,0,0 - DO NOT FIT,R79,R_0402_1005Metric,0,,,,,,,,
